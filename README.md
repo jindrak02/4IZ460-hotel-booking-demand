@@ -22,11 +22,14 @@ Planned methods:
 - 4ft-Miner
 - SD4ft-Miner
 - CF-Miner
+- KL-Miner
 - Contingency tables
 - Explainable AI on a shared Random Forest model (PFI, ALE, SHAP, ...)
 
 Analyses are implemented in Python, primarily with the [CleverMiner](https://pypi.org/project/cleverminer/) library
 (first part) and [scikit-learn](https://scikit-learn.org/) (second part).
+No Python library implements KL-Miner, so `analyses/kl-miner/klminer.py` is our own
+implementation of the GUHA procedure (KL-relations `R ≈ C / χ` with the `SUM` and Kendall's `TauB` quantifiers).
 
 ## Dataset
 
@@ -55,6 +58,7 @@ without downloading it manually.
 │   ├── 4ft-miner/
 │   ├── sd4ft-miner/
 │   ├── cf-miner/
+│   ├── kl-miner/     # own KL-Miner implementation (klminer.py) and its analyses
 │   ├── contingency-tables/
 │   └── xai/          # second part: explainable AI on one shared model
 │       └── models/   # shared Random Forest (rf_model.ipynb) and its checks
