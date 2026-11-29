@@ -24,7 +24,7 @@ Planned methods:
 - CF-Miner
 - KL-Miner
 - Contingency tables
-- Explainable AI on a shared Random Forest model (PFI, ALE, SHAP, ...)
+- Explainable AI on a shared Random Forest model (PFI, ALE, SHAP, ICE, ...)
 
 Analyses are implemented in Python, primarily with the [CleverMiner](https://pypi.org/project/cleverminer/) library
 (first part) and [scikit-learn](https://scikit-learn.org/) (second part).
@@ -63,7 +63,8 @@ without downloading it manually.
 │   └── xai/          # second part: explainable AI on one shared model
 │       ├── models/   # shared Random Forest (rf_model.ipynb) and its checks
 │       ├── pfi/      # permutation feature importance (cancellation_importance.ipynb)
-│       └── shap/     # SHAP explanations of the same model (cancellation_drivers.ipynb)
+│       ├── shap/     # SHAP explanations of the same model (cancellation_drivers.ipynb)
+│       └── ice/      # ICE curves for special requests (special_requests_ice.ipynb)
 ├── reports/          # interim and final project presentations
 ├── pyproject.toml    # project metadata and dependency list
 ├── .python-version   # Python version for uv (3.12)
