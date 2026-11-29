@@ -57,7 +57,9 @@ without downloading it manually.
 │   ├── cf-miner/
 │   ├── contingency-tables/
 │   └── xai/          # second part: explainable AI on one shared model
-│       └── models/   # shared Random Forest (rf_model.ipynb) and its checks
+│       ├── models/   # shared Random Forest (rf_model.ipynb) and its checks
+│       ├── pfi/      # permutation feature importance (cancellation_importance.ipynb)
+│       └── shap/     # SHAP explanations of the same model (cancellation_drivers.ipynb)
 ├── reports/          # interim and final project presentations
 ├── pyproject.toml    # project metadata and dependency list
 ├── .python-version   # Python version for uv (3.12)

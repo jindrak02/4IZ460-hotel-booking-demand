@@ -8,6 +8,7 @@ dependencies = [
     "cleverminer>=1.2.8",
     "pandas>=3.1.0",
     "scikit-learn>=1.9.1",
+    "shap>=0.54.1",
 ]
 
 [dependency-groups]
