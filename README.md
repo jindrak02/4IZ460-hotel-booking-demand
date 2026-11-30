@@ -57,6 +57,7 @@ without downloading it manually.
 │   ├── cf-miner/
 │   ├── contingency-tables/
 │   └── xai/          # second part: explainable AI on one shared model
+│       ├── ale/      # accumulated local effects of the same model (cancellation_effect_shape.ipynb)
 │       ├── models/   # shared Random Forest (rf_model.ipynb) and its checks
 │       ├── pfi/      # permutation feature importance (cancellation_importance.ipynb)
 │       └── shap/     # SHAP explanations of the same model (cancellation_drivers.ipynb)
