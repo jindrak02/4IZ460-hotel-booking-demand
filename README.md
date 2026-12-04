@@ -23,6 +23,7 @@ Planned methods:
 - SD4ft-Miner
 - CF-Miner
 - KL-Miner
+- SDCF-Miner
 - Contingency tables
 - Explainable AI on a shared Random Forest model (PFI, ALE, SHAP, ICE, ...)
 
@@ -30,6 +31,10 @@ Analyses are implemented in Python, primarily with the [CleverMiner](https://pyp
 (first part) and [scikit-learn](https://scikit-learn.org/) (second part).
 No Python library implements KL-Miner, so `analyses/kl-miner/klminer.py` is our own
 implementation of the GUHA procedure (KL-relations `R ≈ C / χ` with the `SUM` and Kendall's `TauB` quantifiers).
+SDCF-Miner is not in CleverMiner either; `analyses/sdcf-miner/` runs CF-Miner once on each of the two
+sets and evaluates the SDCF-quantifier on the paired histograms. That task also derives the timing of
+a cancellation from `reservation_status_date`, so it reads `data/raw/` with the cleaning rules of
+`scripts/prepare_data.py` instead of changing the shared dataset.
 
 ## Dataset
 
@@ -59,6 +64,7 @@ without downloading it manually.
 │   ├── sd4ft-miner/
 │   ├── cf-miner/
 │   ├── kl-miner/     # own KL-Miner implementation (klminer.py) and its analyses
+│   ├── sdcf-miner/   # SDCF-Miner via paired CF-Miner runs (late_cancellations_city_vs_resort.ipynb)
 │   ├── contingency-tables/
 │   └── xai/          # second part: explainable AI on one shared model
 │       ├── ale/      # accumulated local effects of the same model (cancellation_effect_shape.ipynb)
