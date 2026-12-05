@@ -25,7 +25,7 @@ Planned methods:
 - KL-Miner
 - SDCF-Miner
 - Contingency tables
-- Explainable AI on a shared Random Forest model (PFI, ALE, SHAP, ICE, global surrogate, ...)
+- Explainable AI on a shared Random Forest model (PFI, ALE, SHAP, ICE, global surrogate, counterfactuals, ...)
 
 Analyses are implemented in Python, primarily with the [CleverMiner](https://pypi.org/project/cleverminer/) library
 (first part) and [scikit-learn](https://scikit-learn.org/) (second part).
@@ -72,7 +72,8 @@ without downloading it manually.
 │       ├── pfi/      # permutation feature importance (cancellation_importance.ipynb)
 │       ├── shap/     # SHAP explanations of the same model (cancellation_drivers.ipynb)
 │       ├── ice/      # ICE curves for special requests (special_requests_ice.ipynb)
-│       └── surrogate/ # global surrogate tree of the same model (cancellation_rules_surrogate.ipynb)
+│       ├── surrogate/ # global surrogate tree of the same model (cancellation_rules_surrogate.ipynb)
+│       └── counterfactuals/ # DiCE counterfactuals for a risky booking profile (cancellation_counterfactuals.ipynb)
 ├── reports/          # interim and final project presentations
 ├── pyproject.toml    # project metadata and dependency list
 ├── .python-version   # Python version for uv (3.12)
